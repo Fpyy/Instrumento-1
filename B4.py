@@ -5,4 +5,6 @@ o que acontece com a execução do programa?
 Como o Python chama esse tipo de interrupção e qual a importância de o programador estar atento a isso? (Valor: 2,0 pontos)
 '''
 
-float(input('A'))
+# O programa não funciona e retorna um erro. 
+# O python chama esse tipo de interrupção de ValueError. 
+# É importante o programador estar atento a isso pois causa falhas no programa caso a pessoa á utilizá-lo não esteja atenta, ou não saiba que não se deve escrever por extenso.
